@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">COMMANDA BOT</string>
+    <string name="accessibility_service_label">COMMANDA BOT Auto-Scroll Service</string>
+    <string name="accessibility_service_description">Automates smooth screen scrolling and gesture navigation according to your custom preferences.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "COMMANDA BOT",
+  "description": "Smart, lightweight auto-scroll and gesture assistant with floating controls and offline local settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
